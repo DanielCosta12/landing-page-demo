@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forno da Esquina | Padaria de bairro (demonstração)</title>
+<meta name="description" content="Página de demonstração para uma padaria fictícia: cardápio, horários, encomendas e contato.">
+<meta name="robots" content="noindex">
+<style>
+  :root{
+    --trigo:#f6efe4; --crosta:#8a4b1f; --crosta-esc:#5e3213; --tinta:#2a211b;
+    --cinza:#6d6259; --linha:#e6dccd; --verde:#1f7a4d;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Georgia,"Times New Roman",serif;color:var(--tinta);background:var(--trigo);line-height:1.55}
+  .sans{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  a{color:inherit}
+  .demo{background:var(--tinta);color:#fff;text-align:center;font:600 13px/1.4 system-ui,sans-serif;padding:8px 16px}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+  header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+  .logo{font-size:22px;font-weight:700;color:var(--crosta-esc);text-decoration:none}
+  nav a{font:500 15px system-ui,sans-serif;text-decoration:none;margin-left:22px;color:var(--cinza)}
+  nav a:hover{color:var(--crosta)}
+  .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:48px 0 64px}
+  h1{font-size:clamp(34px,5vw,54px);line-height:1.08;color:var(--crosta-esc);letter-spacing:-.5px}
+  .hero p{font-size:19px;color:var(--cinza);margin:18px 0 28px;max-width:30em}
+  .btn{display:inline-block;font:600 16px system-ui,sans-serif;text-decoration:none;padding:14px 24px;border-radius:10px}
+  .btn-zap{background:var(--verde);color:#fff}
+  .btn-zap:hover{background:#17603c}
+  .btn-sec{color:var(--crosta-esc);border:2px solid var(--crosta);margin-left:10px}
+  .hero-art{position:relative;aspect-ratio:1/1;border-radius:50%;background:#efe2cf;display:grid;place-items:center}
+  .hero-art svg{width:78%;height:auto}
+  .hero-art span{position:absolute;bottom:14%;font:600 14px system-ui,sans-serif;background:#fff;padding:8px 14px;border-radius:999px;color:var(--crosta-esc);box-shadow:0 2px 8px rgba(0,0,0,.08)}
+  section{padding:56px 0;border-top:1px solid var(--linha)}
+  h2{font-size:32px;color:var(--crosta-esc);margin-bottom:8px}
+  .sub{color:var(--cinza);margin-bottom:28px}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .card{background:#fff;border:1px solid var(--linha);border-radius:14px;padding:22px}
+  .card h3{font-size:20px;margin-bottom:6px}
+  .card p{color:var(--cinza);font-size:15px}
+  .preco{font:700 18px system-ui,sans-serif;color:var(--crosta);margin-top:12px}
+  .info{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+  table{width:100%;border-collapse:collapse;font:16px system-ui,sans-serif}
+  td{padding:10px 0;border-bottom:1px solid var(--linha)}
+  td:last-child{text-align:right;font-weight:600}
+  ol{padding-left:22px;font:16px/1.7 system-ui,sans-serif}
+  .cta{background:var(--crosta-esc);color:#fff;border-radius:18px;padding:40px;text-align:center}
+  .cta h2{color:#fff}
+  .cta p{color:#f1e3d3;margin:8px 0 24px}
+  footer{padding:28px 0 40px;color:var(--cinza);font:14px system-ui,sans-serif;text-align:center}
+  @media (max-width:760px){
+    nav{display:none}
+    .hero{grid-template-columns:1fr;padding:24px 0 40px}
+    .hero-art{max-width:260px;margin:0 auto;order:-1}
+    .cards,.info{grid-template-columns:1fr}
+    .btn-sec{margin:12px 0 0}
+    .btn{display:block;text-align:center}
+  }
+</style>
+</head>
+<body>
+<div class="demo">Demonstração de portfólio: negócio, preços e contatos fictícios.</div>
+
+<div class="wrap">
+  <header>
+    <a class="logo" href="#">Forno da Esquina</a>
+    <nav><a href="#cardapio">Cardápio</a><a href="#horarios">Horários</a><a href="#encomendas">Encomendas</a></nav>
+  </header>
+
+  <div class="hero">
+    <div>
+      <h1>Pão quentinho às 6h, todo dia, na sua esquina.</h1>
+      <p class="sans">Padaria de bairro com pão francês de fermentação lenta, bolos caseiros e salgados para festa. Encomende pelo WhatsApp e retire sem fila.</p>
+      <a class="btn btn-zap" href="#encomendas">Pedir pelo WhatsApp</a><a class="btn btn-sec" href="#cardapio">Ver cardápio</a>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 200 120" xmlns="http://www.w3.org/2000/svg">
+        <ellipse cx="100" cy="98" rx="86" ry="10" fill="#d9c6aa"/>
+        <path d="M18 78 C18 34 60 16 100 16 C140 16 182 34 182 78 C182 92 168 96 100 96 C32 96 18 92 18 78 Z" fill="#c07a36"/>
+        <path d="M30 74 C32 44 64 28 100 28 C136 28 168 44 170 74" fill="none" stroke="#a5622a" stroke-width="3"/>
+        <g stroke="#f1d3a3" stroke-width="5" stroke-linecap="round" fill="none">
+          <path d="M60 40 C66 52 70 60 72 70"/><path d="M92 32 C98 46 101 56 102 68"/><path d="M124 34 C130 46 133 56 134 68"/>
+        </g>
+      </svg>
+      <span>Fornada nova a cada 2 h</span>
+    </div>
+  </div>
+</div>
+
+<section id="cardapio">
+  <div class="wrap">
+    <h2>Mais pedidos</h2>
+    <p class="sub sans">Preços de exemplo.</p>
+    <div class="cards sans">
+      <div class="card"><h3>Pão francês</h3><p>Casca fina, miolo leve. Fornadas às 6h, 10h, 16h e 18h.</p><div class="preco">R$ 0,90 a unidade</div></div>
+      <div class="card"><h3>Bolo caseiro</h3><p>Cenoura com chocolate, fubá ou laranja. Fatia ou inteiro.</p><div class="preco">R$ 32 o inteiro</div></div>
+      <div class="card"><h3>Kit festa</h3><p>100 salgados sortidos fritos na hora, com 24 h de antecedência.</p><div class="preco">R$ 85 o cento</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="horarios">
+  <div class="wrap info">
+    <div>
+      <h2>Horários</h2>
+      <p class="sub sans">Aberto também em feriados, das 7h às 13h.</p>
+      <table>
+        <tr><td>Segunda a sexta</td><td>6h às 20h</td></tr>
+        <tr><td>Sábado</td><td>6h às 18h</td></tr>
+        <tr><td>Domingo</td><td>7h às 13h</td></tr>
+      </table>
+    </div>
+    <div id="encomendas">
+      <h2>Como encomendar</h2>
+      <p class="sub sans">Em três passos, sem ligar.</p>
+      <ol>
+        <li>Chame no WhatsApp e diga o que quer.</li>
+        <li>Receba a confirmação com o valor e o horário de retirada.</li>
+        <li>Retire no balcão de encomendas, sem fila.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="cta">
+      <h2>Vai ter festa ou café da manhã especial?</h2>
+      <p class="sans">Monte seu pedido e reserve o horário de retirada.</p>
+      <a class="btn btn-zap" href="#" title="Na versão real, abre o WhatsApp do negócio">Pedir pelo WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  Forno da Esquina é um negócio fictício, criado para demonstração de portfólio.
+</footer>
+</body>
+</html>
